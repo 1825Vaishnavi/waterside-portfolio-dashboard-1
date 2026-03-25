@@ -5,6 +5,13 @@ A data-driven analytics dashboard built using Streamlit + Python to analyze reve
 > Built specifically for Waterside Group by Vaishnavi Gajarla - Northeastern University
 
 ---
+
+
+##  Live Demo
+
+🔗 https://waterside-portfolio-dashboard-1-5qmnba7fe9la9svmnpqbxf.streamlit.app
+
+
 ##  Features
 
 ## Portfolio Overview - Revenue breakdown, category distribution, and geographic presence across Cape Cod, Boston, NH, and Florida
