@@ -68,6 +68,3 @@ streamlit run app.py
 | Event Booking Platform     | Timber Axe Bar & Bowl             | $35K+             |
 
 ---
-
-If you want next level:
-I can tweak this to sound **even more recruiter-heavy (like FAANG/Big Tech style impact)** or help you add **deployment badge + live demo link**.
