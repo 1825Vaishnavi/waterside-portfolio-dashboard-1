@@ -2,7 +2,7 @@
 
 A data-driven analytics dashboard built using Streamlit + Python to analyze revenue, seasonal trends, technology maturity, and identify high-impact co-op opportunities across 20+ Waterside Group businesses.
 
-> Built specifically for Waterside Group by Vaishnavi Gajarla — Northeastern University
+> Built specifically for Waterside Group by Vaishnavi Gajarla - Northeastern University
 
 ---
 ##  Features
